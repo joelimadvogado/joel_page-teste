@@ -83,7 +83,7 @@ describe("Smoke test de produção", () => {
     expect(html).toContain("OAB/PE 57.976");
     expect(html).toContain('id="areas-de-atuacao"');
     expect(html).toContain("Publicações");
-    expect(html).toContain("/images/icon-joel.ico");
+    expect(html).toContain("/images/icon-joel-preto-arredondado.ico");
     expect(html).not.toContain("wa.me/5587999615807");
     expect(html).not.toContain("(87) 9 9961-5807");
     expect(response.headers.get("content-security-policy")).toContain("default-src 'self'");

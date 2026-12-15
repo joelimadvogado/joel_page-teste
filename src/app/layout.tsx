@@ -57,7 +57,7 @@ export const metadata: Metadata = {
     follow: true,
   },
   icons: {
-    icon: "/images/icon-joel.ico",
+    icon: "/images/icon-joel-preto-arredondado.ico",
     apple: "/images/apple-icon-joel.ico",
   },
 };

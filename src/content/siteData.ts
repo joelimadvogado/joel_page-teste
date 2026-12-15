@@ -2,6 +2,7 @@ export interface InstagramReel {
   id: string;
   url: string;
   title: string;
+  thumbnail?: string;
 }
 
 export interface PracticeArea {
@@ -133,16 +134,19 @@ export const SITE_DATA = {
       id: "1",
       url: "https://www.instagram.com/reel/Dgasd1PpRpU/",
       title: "Informativo jurídico — Reel 1",
+      thumbnail: "/images/reel1.jpg",
     },
     {
       id: "2",
       url: "https://www.instagram.com/reel/DcywxAitlgj/",
       title: "Informativo jurídico — Reel 2",
+      thumbnail: "/images/reel2.jpg",
     },
     {
       id: "3",
       url: "https://www.instagram.com/reel/DgK5t-mNj8Z/",
       title: "Informativo jurídico — Reel 3",
+      thumbnail: "/images/reel3.jpg",
     },
   ] satisfies InstagramReel[],
 };

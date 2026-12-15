@@ -49,3 +49,8 @@ next-env.d.ts
 .antigravity/
 .antigravityignore
 brain/
+
+# temporary / non-production assets
+*.zip
+public/images/video-real.jpg
+public/images/icon-joel-preto.ico
